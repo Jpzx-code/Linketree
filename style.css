@@ -1,0 +1,24 @@
+body{
+background-color: steelblue;
+text-align: center
+}
+img{width:500px ;
+height: 500px;
+border-radius: 75px;
+}
+h2{
+  font-size: 18px;
+}
+body{
+    background-color: slategrey;
+    font-family: 'Trebuchet MS';
+    color: beige;
+        text-align: center;
+}
+
+a {
+background-color: beige;
+font-size: 20px;
+border-radius: 10px;
+padding: 10px; ;
+}
